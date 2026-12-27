@@ -1,0 +1,2 @@
+39a567f9fcd3153d9b5c57a42d82a37f9315fd74a51c6d86ebcdd1878590bb17  X-Copilot-v2.0.1-Astra-Ultra-Windows.zip
+fff10e2e8d91fbab407a2147181a47ff86a4cb8eb3f94f70d3dc459e943c4a01  X-Copilot-v2.0.1-Astra-Ultra-Source.zip
